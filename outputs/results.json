@@ -1,0 +1,80 @@
+{
+  "seed": 20261220,
+  "historical_years": 20,
+  "simulated_years_per_model": 300000,
+  "synthetic_events": 973,
+  "frequencies": {
+    "poisson": {
+      "mu": 48.65
+    },
+    "negative_binomial": {
+      "mu": 48.65,
+      "r": 8.44339542309178
+    }
+  },
+  "severities": {
+    "lognormal": {
+      "shape": 1.3787800252730644,
+      "scale": 24180.645327885115
+    },
+    "pareto_ii": {
+      "shape": 1.9688531452410998,
+      "scale": 60587.09545147543
+    }
+  },
+  "selected_frequency": "negative_binomial",
+  "selected_severity": "lognormal",
+  "annual_count_mean": 48.65,
+  "annual_count_sample_variance": 366.1342105263157,
+  "metrics": [
+    {
+      "frequency": "poisson",
+      "severity": "lognormal",
+      "mean_loss": 3044425.350765514,
+      "var_999": 10296531.908241687,
+      "var_mc_ci_low": 10052305.777684433,
+      "var_mc_ci_high": 10536942.195795286,
+      "expected_shortfall_999": 13106822.437880399,
+      "theoretical_mean": 3043372.398071728
+    },
+    {
+      "frequency": "poisson",
+      "severity": "pareto_ii",
+      "mean_loss": 3043681.6653320924,
+      "var_999": 17765580.395419903,
+      "var_mc_ci_low": 16843201.642872047,
+      "var_mc_ci_high": 18522251.32127595,
+      "expected_shortfall_999": 32610335.13628331,
+      "theoretical_mean": 3042320.9215889745
+    },
+    {
+      "frequency": "negative_binomial",
+      "severity": "lognormal",
+      "mean_loss": 3043715.934271817,
+      "var_999": 11298961.935712527,
+      "var_mc_ci_low": 11118500.207740644,
+      "var_mc_ci_high": 11556415.196117913,
+      "expected_shortfall_999": 13899818.223593412,
+      "theoretical_mean": 3043372.398071728
+    },
+    {
+      "frequency": "negative_binomial",
+      "severity": "pareto_ii",
+      "mean_loss": 3035708.9498524307,
+      "var_999": 18066680.71746623,
+      "var_mc_ci_low": 17503810.66901746,
+      "var_mc_ci_high": 18740276.597393837,
+      "expected_shortfall_999": 29099415.050047696,
+      "theoretical_mean": 3042320.9215889745
+    }
+  ],
+  "basel": {
+    "business_indicator": 2000000000.0,
+    "bic": 270000000.0,
+    "loss_component": 50976408.67788291,
+    "internal_loss_multiplier": 0.6840036271243536,
+    "capital": 184680979.32357547,
+    "capital_if_ilm_one": 270000000.0
+  },
+  "selected_var_to_basel_capital": 0.06118097259986837
+}

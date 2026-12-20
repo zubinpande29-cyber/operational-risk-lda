@@ -1,0 +1,5 @@
+family,model,aic
+frequency,poisson,250.01782995709982
+frequency,negative_binomial,175.06885069780506
+severity,lognormal,23031.88477570991
+severity,pareto_ii,23049.107751350974

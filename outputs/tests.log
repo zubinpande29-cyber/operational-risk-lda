@@ -1,0 +1,9 @@
+test_bic_boundaries (test_lda.ModelChecks.test_bic_boundaries) ... ok
+test_fit_and_simulation (test_lda.ModelChecks.test_fit_and_simulation) ... ok
+test_neutral_multiplier (test_lda.ModelChecks.test_neutral_multiplier) ... ok
+test_zero_event_years (test_lda.ModelChecks.test_zero_event_years) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.028s
+
+OK

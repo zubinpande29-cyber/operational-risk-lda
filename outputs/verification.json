@@ -1,0 +1,18 @@
+{
+  "full_rerun_identical": true,
+  "tests_passed": true,
+  "python": "3.14.2",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "sha256": {
+    "Project_Notes.md": "0b4d5811e38eb0243b39aecf8bdb05f1e5ab4836f91be31248e3125d8e2cd786",
+    "outputs/model_fit.csv": "424894d5d9bf4c9cad329f91271c4acf3e4420cb8e0b4df932a9f5fae50808bf",
+    "outputs/risk_metrics.csv": "64b276cba5ac00a936bc6a4306e68a5defeeb9f4e662e8e632369c0d1073879a",
+    "outputs/synthetic_annual.csv": "bc04f9f9283c42bf9afb840df9600603954f96712d17bf1c86188ea319ce2e98",
+    "outputs/synthetic_events.csv": "5e925d312870b19e69c7fb2faa656fe51a5699491d664238b8ea6ccee2f5a9a1",
+    "outputs/results.json": "b69d85fe68d72f37bfc0821834ffe4935cdf5fa95a5c30c88e339931f6ff2f32",
+    "outputs/loss_distributions.png": "1ebe4ff2270e6a8e4b3bdf31305892950dd95c3d227d4a1ba8169363bbb29d00"
+  }
+}

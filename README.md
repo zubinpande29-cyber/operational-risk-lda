@@ -1,5 +1,48 @@
 # Operational Risk Loss Distribution Approach
 
+Fits frequency and severity models to operational loss events and simulates annual aggregate losses to estimate 99.9% VaR and expected shortfall, with an illustrative Basel standardised-approach comparison.
+
+**Data:** ALL SYNTHETIC. Twenty years of fixed-seed simulated loss events (973 events); they do not represent any real bank's losses. The Basel business indicator (USD 2 billion) is also an assumed input.
+
+## Results
+
+From `outputs/results.json`, `outputs/risk_metrics.csv` and `outputs/model_fit.csv` (USD, synthetic; 300,000 simulated years per model):
+
+| Metric | Value |
+|---|---:|
+| Selected model (lowest AIC per marginal) | Negative binomial frequency, lognormal severity |
+| Frequency AIC: negative binomial vs Poisson | 175.07 vs 250.02 |
+| Annual mean loss | 3,043,716 |
+| 99.9% annual VaR (95% Monte Carlo interval) | 11,298,962 (11,118,500 to 11,556,415) |
+| 99.9% expected shortfall | 13,899,818 |
+| 99.9% VaR with Pareto Type II severity instead | 18,066,681 |
+| Illustrative Basel standardised capital | 184,680,979 |
+| Selected VaR / illustrative Basel capital | 0.061 |
+
+![Loss distributions](outputs/loss_distributions.png)
+
+## How to run
+
+Needs Python with numpy, pandas, scipy and matplotlib. From this directory:
+
+```sh
+python3 lda.py
+python3 -m unittest -v
+python3 verify.py
+```
+
+`lda.py` also regenerates `Project_Notes.md`. `verify.py` reruns the analysis, checks identical artifact hashes and reruns the tests, rewriting the logs under `outputs/`.
+
+## Limits
+
+- Educational model comparison on synthetic data, not a validated production capital model.
+- The Monte Carlo interval reflects simulation noise only; it excludes parameter, model and data uncertainty, and a 20-year history cannot establish an extreme tail estimate.
+- Model selection is in-sample AIC with no holdout.
+- Fitted Pareto Type II can have an infinite mean or variance, so its tail estimates need care.
+- The Basel figure is a formula illustration with a supplied business indicator, not regulatory advice. LDA VaR and standardised capital are different concepts.
+
+## Details
+
 An offline, synthetic-data portfolio project fitting frequency and severity models and simulating annual aggregate operational losses. Data do not represent real bank losses.
 
 Run from this directory with the installed Python scientific stack:
